@@ -14,7 +14,7 @@ cmake --build buildRedev_sysAdios2 -j2
 
 ## Run ctest
 
-By default the tests will use the BP4 engine.  Copy and rename the `adios2_sst.yaml` in the source dir to `adios2.yaml` to run with the SST engine.
+By default the tests will use the BP4 engine.  Copy and rename the `adios2_sst.yaml` in the source dir to the build directory as `adios2.yaml` to run with the SST engine.
 
 ```
 bsub -q debug -Is -W 0:10 -nnodes 1 -P fus123 $SHELL
