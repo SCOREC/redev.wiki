@@ -119,7 +119,7 @@ rmAdiosFiles
 echo "LSB_MCPU_HOSTS ${LSB_MCPU_HOSTS}"
 numJobNodes=$(echo ${LSB_MCPU_HOSTS} | grep -o -i ' [a-z][0-9]\+n'  | wc -l)
 
-bin=/gpfs/alpine/fus123/scratch/cwsmith/redevTesting/buildRedev_rdma/util_benchsrLarge
+bin=/path/to/buildRedev_sysAdios2/util_benchsrLarge
 
 #252 writers (6 nodes * 42 ranks/node), 18 readers
 factor=14
