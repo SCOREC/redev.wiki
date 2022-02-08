@@ -12,7 +12,7 @@ cmake -S redev -B buildRedev_sysAdios2 -DCMAKE_CXX_COMPILER=g++ -DCMAKE_C_COMPIL
 cmake --build buildRedev_sysAdios2 -j2
 ```
 
-## Run ctest tests
+## Run ctest
 
 By default the tests will use the BP4 engine.  Copy and rename the `adios2_sst.yaml` in the source dir to `adios2.yaml` to run with the SST engine.
 
