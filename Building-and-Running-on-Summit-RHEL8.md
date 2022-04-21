@@ -8,8 +8,8 @@ module load gcc/10.2.0 cmake/3.21.3 adios2/2.7.1
 
 ```
 git clone git@github.com:SCOREC/redev.git
-cmake -S redev -B buildRedev_sysAdios2 -DCMAKE_CXX_COMPILER=g++ -DCMAKE_C_COMPILER=gcc -DMPIEXEC_EXECUTABLE=jsrun
-cmake --build buildRedev_sysAdios2 -j2
+cmake -S redev -B buildRedev_sysAdios2 -DCMAKE_CXX_COMPILER=g++ -DCMAKE_C_COMPILER=gcc -DMPIEXEC_EXECUTABLE=jsrun -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=buildRedev_sysAdios2/install
+cmake --build buildRedev_sysAdios2 -j2 --target install
 ```
 
 ## Run ctest
